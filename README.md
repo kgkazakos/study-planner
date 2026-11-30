@@ -21,7 +21,7 @@ Most research studies get scoped in a slide deck or a rough estimate in someone'
 - **Resource estimation** — Participant counts, researcher hours, incentive budgets, and total cost estimates (with 15% buffer) per method
 - **Risk register** — Three pre-built risks per method; LLM enrichment generates study-specific risks and strategic recommendations
 - **LLM enrichment via DSPy** — One flag activates ChainOfThought enrichment: per-phase guidance notes, methodological rationale, and tailored recommendations
-- **Three LLM backends** — `openai/gpt-4o-mini`, `anthropic/claude-sonnet-4-6`, `gemini/gemini-2.0-flash`
+- **Three LLM backends** — `openai/gpt-4o-mini`, `anthropic/claude-sonnet-4-6`, `gemini/gemini-4-neon`
 - **Streamlit UI** — Full multi-tab interface with Gantt chart, phase detail cards, cost breakdown donut, and JSON download
 - **CLI** — `plan`, `plan-file`, `timeline`, and `estimate` commands with `--json-output` for CI integration
 - **Zero API key required** — Core runs entirely offline; LLM enrichment is opt-in
@@ -151,7 +151,7 @@ Set the appropriate environment variable before running:
 ```bash
 export ANTHROPIC_API_KEY="..."       # anthropic/claude-opus-4-6, claude-sonnet-4-6
 export OPENAI_API_KEY="..."          # openai/gpt-5.5, gpt-5.4-mini
-export GEMINI_API_KEY="..."          # gemini/gemini-3.1-pro-preview, gemini-2.5-flash
+export GEMINI_API_KEY="..."          # gemini/gemini-4-neon, gemini-4-neon
 ```
 
 ---
